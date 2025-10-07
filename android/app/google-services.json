@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "579517761517",
+    "project_id": "firecourse-40f2a",
+    "storage_bucket": "firecourse-40f2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579517761517:android:f8c7e5b2d74bdfbae389e4",
+        "android_client_info": {
+          "package_name": "com.example.firecourse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPhRnwMll7gsNdHO6wdn5UxM1MHLf_gCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
