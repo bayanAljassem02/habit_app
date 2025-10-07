@@ -53,7 +53,7 @@ class SignUpPage extends StatelessWidget {
         height: 10,
       ),
       Text(
-        "we will help you to Be the best of you ",
+        "we will help you2 to Be the best of you ",
         textAlign: TextAlign.center,
         style: TextStyle(
             fontSize: 18,
