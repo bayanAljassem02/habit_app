@@ -42,7 +42,7 @@ class SignUpPage extends StatelessWidget {
 
     const SizedBox(height: 20),
       Text(
-        "Welcome ",
+        "hello ",
         textAlign: TextAlign.center,
         style: TextStyle(
             fontSize: 28,
