@@ -7,7 +7,7 @@ class NotificationService {
   FlutterLocalNotificationsPlugin();
 
   static Future<void> init() async {
-    // إعدادات Android
+
     const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
     const initSettings = InitializationSettings(android: androidInit);
 
@@ -32,7 +32,7 @@ class NotificationService {
     tz.TZDateTime start = tz.TZDateTime.from(habitTime, tz.local);
     tz.TZDateTime end = tz.TZDateTime.from(endDate, tz.local);
 
-    // حماية من الوقت الماضي
+
     final now = tz.TZDateTime.now(tz.local);
     if (end.isBefore(now)) return; // إذا انتهت الفترة، لا ننشئ إشعار
     if (start.isBefore(now)) start = now.add(const Duration(seconds: 1));

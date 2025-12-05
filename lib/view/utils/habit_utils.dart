@@ -11,7 +11,7 @@ bool isHabitOnDay(Habit habit, DateTime day) {
 
   switch (habit.repeatPattern) {
     case "Daily":
-      return true; // كل يوم بين start و end
+      return true;
     case "weekly":
       return selected.weekday == start.weekday;
     case "monthly":
